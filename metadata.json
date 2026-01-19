@@ -1,0 +1,7 @@
+{
+  "name": "LandQuest Mobilizer",
+  "description": "A comprehensive fundraising management platform for organizations to track contributions across departments, reconcile M-Pesa transactions using AI, and visualize progress towards a 6 million target.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
